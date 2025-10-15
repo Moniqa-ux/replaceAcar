@@ -1,0 +1,15 @@
+[13-Jan-2025 16:49:10 Europe/London] PHP Warning:  Undefined property: PHPMailer\PHPMailer\PHPMailer::$mailer in /home/claimlin/replace-a-car.co.uk/index.php on line 242
+[13-Jan-2025 16:49:10 Europe/London] PHP Fatal error:  Uncaught Error: Call to a member function addAddress() on null in /home/claimlin/replace-a-car.co.uk/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/claimlin/replace-a-car.co.uk/index.php on line 242
+[14-Jan-2025 08:57:35 Europe/London] PHP Warning:  Undefined property: PHPMailer\PHPMailer\PHPMailer::$mailer in /home/claimlin/replace-a-car.co.uk/index.php on line 242
+[14-Jan-2025 08:57:35 Europe/London] PHP Fatal error:  Uncaught Error: Call to a member function addAddress() on null in /home/claimlin/replace-a-car.co.uk/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/claimlin/replace-a-car.co.uk/index.php on line 242
+[15-Jan-2025 13:52:26 Europe/London] PHP Warning:  Undefined property: PHPMailer\PHPMailer\PHPMailer::$mailer in /home/claimlin/replace-a-car.co.uk/index.php on line 242
+[15-Jan-2025 13:52:26 Europe/London] PHP Fatal error:  Uncaught Error: Call to a member function addAddress() on null in /home/claimlin/replace-a-car.co.uk/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/claimlin/replace-a-car.co.uk/index.php on line 242
